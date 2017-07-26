@@ -1,3 +1,5 @@
-# UUID               	Group Name
+# UUID                                  	Group Name
 #
-mdb:chrome-git-admins	mdb/chrome-git-admins
+1d21d7f7db3a11dd4a44337dbff67a0c1ec40fec	chromium-committers
+global:Registered-Users                 	Logged-in Public Users
+mdb:chrome-git-admins                   	mdb/chrome-git-admins
