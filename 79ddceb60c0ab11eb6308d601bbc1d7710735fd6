@@ -22,6 +22,30 @@
       "revId": "79ddceb60c0ab11eb6308d601bbc1d7710735fd6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d776cc4d_96ff7ae8",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1141499
+      },
+      "writtenOn": "2018-08-10T00:08:26Z",
+      "side": 0,
+      "message": "no. I dunno why gerrit removes it. Will edit manually back.",
+      "parentUuid": "23397bfb_e3098bd9",
+      "range": {
+        "startLine": 31,
+        "startChar": 1,
+        "endLine": 31,
+        "endChar": 40
+      },
+      "revId": "79ddceb60c0ab11eb6308d601bbc1d7710735fd6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
