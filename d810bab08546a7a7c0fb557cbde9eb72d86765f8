@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9255cc65_7e4e8209",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1141499
+      },
+      "writtenOn": "2018-08-10T00:00:45Z",
+      "side": 1,
+      "message": "will remove in follow up CLs.",
+      "range": {
+        "startLine": 35,
+        "startChar": 1,
+        "endLine": 35,
+        "endChar": 46
+      },
+      "revId": "d810bab08546a7a7c0fb557cbde9eb72d86765f8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
