@@ -22,6 +22,30 @@
       "revId": "8a73bddc7101fa1db7076e647174dfa7fe5fc749",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7357c569_34e74794",
+        "filename": "groups",
+        "patchSetId": 4
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1167909
+      },
+      "writtenOn": "2020-03-16T21:35:26Z",
+      "side": 1,
+      "message": "Ack. Added comment to the group description.",
+      "parentUuid": "cda46d00_cc5d83d8",
+      "range": {
+        "startLine": 4,
+        "startChar": 41,
+        "endLine": 4,
+        "endChar": 61
+      },
+      "revId": "8a73bddc7101fa1db7076e647174dfa7fe5fc749",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
