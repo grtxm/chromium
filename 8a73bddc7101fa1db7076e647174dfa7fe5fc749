@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cda46d00_cc5d83d8",
+        "filename": "groups",
+        "patchSetId": 4
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1196209
+      },
+      "writtenOn": "2020-03-16T21:17:58Z",
+      "side": 1,
+      "message": "Please ensure that only BCID L3 jobs have membership in this group.",
+      "range": {
+        "startLine": 4,
+        "startChar": 41,
+        "endLine": 4,
+        "endChar": 61
+      },
+      "revId": "8a73bddc7101fa1db7076e647174dfa7fe5fc749",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
