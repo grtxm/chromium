@@ -22,6 +22,30 @@
       "revId": "397b4592f55ca1f06f7829cc607975f2b271e527",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f62d935_9f1c29b3",
+        "filename": "project.config",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1167909
+      },
+      "writtenOn": "2020-03-16T20:20:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e7f40e11_4fed8af5",
+      "range": {
+        "startLine": 45,
+        "startChar": 1,
+        "endLine": 45,
+        "endChar": 36
+      },
+      "revId": "397b4592f55ca1f06f7829cc607975f2b271e527",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
