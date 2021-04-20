@@ -1,6 +1,7 @@
 # UUID                                  	Group Name
 #
 3d0a66ed8f9706f4df433a293bac0330232af1d6	chromium-branch-creators
+66a514c2b4c6a1731b5ce1e8d1ef6f95ee654885	owners-override-chromium
 82b6b26fe9f135f93b27623a792029a5aaf11470	chromium-borg-robots
 9b55dc165726971e9ff162a6837ede1431e87be3	chromium-src-cl-abandon-power
 cria:project-chromium-committers        	cria/project-chromium-committers
