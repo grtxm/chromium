@@ -26,7 +26,6 @@ void AddStandardSchemeHelper(const std::string& scheme) {
 }  // namespace
 
 namespace content {
-
 void RegisterContentSchemes(bool lock_standard_schemes) {
   std::vector<std::string> additional_standard_schemes;
   std::vector<std::string> additional_savable_schemes;
@@ -75,5 +74,4 @@ void RegisterContentSchemes(bool lock_standard_schemes) {
     SetSavableSchemes(savable_schemes);
   }
 }
-
 }  // namespace content
