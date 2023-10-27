@@ -16,6 +16,24 @@
       "message": "chromium/src overrides those submit requirements, so we need at least that updated too. There might be other chromium related repos that need to be updated.\n\nhttps://chromium.googlesource.com/chromium/src/+/refs/meta/config/project.config#213",
       "revId": "64c6a60c86e3e9987c2ac97dfaf1673e48978e80",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f6d13aa_e3401047",
+        "filename": "project.config",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2023-10-27T01:03:49Z",
+      "side": 1,
+      "message": "https://crrev.com/c/4982685 for chromium/src, I\u0027ll check if there are other repos too.",
+      "parentUuid": "652d7ab7_071c0248",
+      "revId": "64c6a60c86e3e9987c2ac97dfaf1673e48978e80",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
