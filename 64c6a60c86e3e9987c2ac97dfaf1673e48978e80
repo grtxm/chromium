@@ -34,6 +34,24 @@
       "parentUuid": "652d7ab7_071c0248",
       "revId": "64c6a60c86e3e9987c2ac97dfaf1673e48978e80",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea4f03f3_2cf318a9",
+        "filename": "project.config",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2023-10-27T01:08:18Z",
+      "side": 1,
+      "message": "I\u0027ve checked, chromium and chromium/src are the only repos that use the `cria/project-chromium-committers` group.",
+      "parentUuid": "3f6d13aa_e3401047",
+      "revId": "64c6a60c86e3e9987c2ac97dfaf1673e48978e80",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
