@@ -34,6 +34,63 @@
       "parentUuid": "f8321abb_6aa49aa1",
       "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8839aa3_8c4063fc",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2024-04-21T22:22:14Z",
+      "side": 1,
+      "message": "Can you explain why each of these permissions is needed? e.g. why does this need to create new branches?",
+      "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77004848_252a5bd3",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2024-04-21T22:22:14Z",
+      "side": 1,
+      "message": "Not sure this makes sense - you\u0027re granting access to an MDB group here, but don\u0027t we need to grant access to the borg role account instead?",
+      "range": {
+        "startLine": 44,
+        "startChar": 10,
+        "endLine": 44,
+        "endChar": 53
+      },
+      "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "697e2c65_d319ae83",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2024-04-21T22:22:14Z",
+      "side": 1,
+      "message": "why does this need to be able to delete branches?",
+      "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
