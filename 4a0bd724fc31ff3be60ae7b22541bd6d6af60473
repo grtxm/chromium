@@ -144,6 +144,48 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "309d771c_313534b3",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2024-04-22T21:15:33Z",
+      "side": 1,
+      "message": "Sounds good. If it needs to create/delete branches under `refs/heads/cherrypicker-temp-*`, let\u0027s list that ref pattern explicitly rather than granting access to refs/heads/*.",
+      "parentUuid": "261d63ff_fdc97dba",
+      "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54acd0eb_e5870bfc",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2024-04-22T21:15:33Z",
+      "side": 1,
+      "message": "Yup, that\u0027s right.",
+      "parentUuid": "4174cc7a_950556c9",
+      "range": {
+        "startLine": 44,
+        "startChar": 10,
+        "endLine": 44,
+        "endChar": 53
+      },
+      "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "697e2c65_d319ae83",
         "filename": "project.config",
         "patchSetId": 2
