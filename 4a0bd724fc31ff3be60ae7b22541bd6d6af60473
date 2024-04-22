@@ -102,6 +102,48 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4174cc7a_950556c9",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1381059
+      },
+      "writtenOn": "2024-04-22T17:59:09Z",
+      "side": 1,
+      "message": "ah, good callout. I didn\u0027t realize humans are involved in this group as well. So is the right thing to do here to include this Gerrit group I created which only contains the service account: https://chromium-review.googlesource.com/admin/groups/20c1194ff14bb6135eccfe3d312c3fb0c71d2f35",
+      "parentUuid": "d7143315_4f946444",
+      "range": {
+        "startLine": 44,
+        "startChar": 10,
+        "endLine": 44,
+        "endChar": 53
+      },
+      "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "261d63ff_fdc97dba",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1381059
+      },
+      "writtenOn": "2024-04-22T17:59:09Z",
+      "side": 1,
+      "message": "Well, I don\u0027t think I can. This is just a speculation. I suspect the service would need to create some temporary reference at `refs/heads/cherrypicker-temp-*` and then remove it. Forge author and committer access makes sense to me because you do want the cherry-picked commit has original author and committer but not the cherrypicker service account. I\u0027d wait for the response on the bug to report back whether the service is working or not.",
+      "parentUuid": "c8839aa3_8c4063fc",
+      "revId": "4a0bd724fc31ff3be60ae7b22541bd6d6af60473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "697e2c65_d319ae83",
         "filename": "project.config",
         "patchSetId": 2
