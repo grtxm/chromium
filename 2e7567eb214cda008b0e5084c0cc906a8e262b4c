@@ -16,6 +16,23 @@
       "message": "I\u0027m not the right person to review this.",
       "revId": "2e7567eb214cda008b0e5084c0cc906a8e262b4c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4d8ffa3_6888ed2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3488304
+      },
+      "writtenOn": "2024-06-24T21:05:36Z",
+      "side": 1,
+      "message": "My email to the mailing list is pending approval",
+      "revId": "2e7567eb214cda008b0e5084c0cc906a8e262b4c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
