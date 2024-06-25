@@ -33,6 +33,23 @@
       "message": "My email to the mailing list is pending approval",
       "revId": "2e7567eb214cda008b0e5084c0cc906a8e262b4c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1abcfcb_26d5aa32",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002500
+      },
+      "writtenOn": "2024-06-25T14:47:43Z",
+      "side": 1,
+      "message": "I\u0027m also am not an owner for this file. \n\nTo find a suitable reviewer look at the OWNERS file for the directories where files are changing, and if there is no such file or the file you are changing does not have a match in the rule lookup (as is the case for this file), then look at the OWNERS file in the parent directory, until you find someone that\u0027s a good match.\n\nThe parent directory (chrome/OWNERS) has plenty of options, and you can pick someone in (or close to) your timzone.",
+      "revId": "2e7567eb214cda008b0e5084c0cc906a8e262b4c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
