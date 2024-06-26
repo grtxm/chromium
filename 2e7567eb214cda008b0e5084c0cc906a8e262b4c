@@ -50,6 +50,24 @@
       "message": "I\u0027m also am not an owner for this file. \n\nTo find a suitable reviewer look at the OWNERS file for the directories where files are changing, and if there is no such file or the file you are changing does not have a match in the rule lookup (as is the case for this file), then look at the OWNERS file in the parent directory, until you find someone that\u0027s a good match.\n\nThe parent directory (chrome/OWNERS) has plenty of options, and you can pick someone in (or close to) your timzone.",
       "revId": "2e7567eb214cda008b0e5084c0cc906a8e262b4c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18ddfcd7_f603791a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3488304
+      },
+      "writtenOn": "2024-06-26T21:58:23Z",
+      "side": 1,
+      "message": "FYI - James Hawkins is listed as an author (I picked a reviewer at random). I thought I also saw somewhere to then try the person who last touched the code in `git blame` as a reviewer. I can\u0027t find that anymore - sorry for the inconvenience!",
+      "parentUuid": "f1abcfcb_26d5aa32",
+      "revId": "2e7567eb214cda008b0e5084c0cc906a8e262b4c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
