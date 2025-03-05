@@ -5,5 +5,6 @@
 82b6b26fe9f135f93b27623a792029a5aaf11470	chromium-borg-robots
 9b55dc165726971e9ff162a6837ede1431e87be3	chromium-src-cl-abandon-power
 cria:project-chromium-committers        	cria/project-chromium-committers
+cria:project-chromium-submit-access     	cria/project-chromium-submit-access
 global:Registered-Users                 	Logged-in Public Users
 mdb:chrome-git-admins                   	mdb/chrome-git-admins
