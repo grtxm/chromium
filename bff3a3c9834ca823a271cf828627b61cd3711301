@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f24dd78_bea63642",
+        "filename": "project.config",
+        "patchSetId": 5
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2025-03-06T01:24:52Z",
+      "side": 1,
+      "message": "revert addPatchSet",
+      "revId": "bff3a3c9834ca823a271cf828627b61cd3711301",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
